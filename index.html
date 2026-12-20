@@ -1,279 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="icon" href="/images/circle.svg" type="image/icon type">
-    <!-- Separate CSS File -->
-
-      <link rel="stylesheet" href="styles/styles.css">  
-      <link href="styles/stylemax600.css" rel="stylesheet" media="all and (max-width: 600px)">
-      <link href="styles/stylemin600.css" rel="stylesheet" media="all and (min-width: 600px)">
-      <link href="styles/stylemin768.css" rel="stylesheet" media="all and (min-width: 768px)"> 
-      <link href="styles/stylemin992.css" rel="stylesheet" media="all and (min-width: 992px)">
-     <link href="styles/stylemin1200.css" rel="stylesheet" media="all and (min-width: 1200px)">   
-     <link href="styles/stylemin1920.css" rel="stylesheet" media="all and (min-width: 1919px)"> 
-    
-    <title>TheFission</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c12">
+  <meta name="description" content="Pocket Server turns your Android phone into a local API server. Create endpoints, shape JSON responses, and test on your Wi-Fi network.">
+  <link rel="icon" href="images/pocket-server/pocket-server-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/pocket-server.css">
+  <title>Pocket Server — Your local API lab</title>
 </head>
 <body>
-     <div id="main-page">
-    <header id="header">
-        <div class="container">
-            <div class="logo">
-                <a href=""><img src="/images/logo.svg" alt="image" class="responsiveLogo"> </a>
-            </div>
-            <nav class="topnav" id="myTopnav">
-              <a href="#main-page" id="active_page">Home</a>
-                <a href="#contact-page">Contact</a>
-                <a href="#">FAQs</a>
-                <a  href="#our_apps" id="button_apps" >Apps</a>
-              </nav>
-           
-        </div>
-      
-    </header>
-   
- <section id="hero">
-     <div class="container-main">
-         <div class="info">
-            <h1><span style="color: #9e9e9e;">TheFission</span> <span style="color:black">Notes</span></h1>
-            <p>We've just launched our simple, elegant<br> and amazing note taking app.</p>
-             <div id="play-btn">
-                <button id="play" onclick="appLink()"></button>
-                <button id="learn">Learn more</button> 
-                </div>
-          </div>
-         <div class="illustration">
-            <img src="/images/mobileIllustration.svg" alt="" style="max-width: 100%; height: auto;"  >
-         </div>
-
-     </div>
-
- </section> 
-</div> 
-
- <!-- ===========================We Build ==================-->
-<div id="build-page">
- <section id="we_build">
-     <div class="we-container">
-            <div class="content_wedo">
-                <h1>We will build your <br> Apps too</h1>
-                <p>Need an <span style="color: #f00;">Android App</span> for your business?<br>
-                    We're experienced developers, eager to work
-                    on your <br> awesome project.
-                </p>
-                <button id="quote-btn">Get a Quote</button>
-                <a href="#our_apps" id="our-work">Our work</a>  
-            </div>
-        </div>
- </section>
-</div>
-
-
- <!-- ===========================Our Apps ==================-->
- <section id="our_apps">
-     <div class="container-apps">
-     <div class="ourApps-content">
-         <div class="content">
-            <h1>Our Apps</h1>
-            <p> theFission Notes is our first Android
-                note taking app. <br>
-                This is more helpful for anyone who
-                wants to write like <br>
-                 essay, poem, stories etc.. <br>
-                 Our upcoming apps will be notified soon.
-            </p>
-         </div>
-         <div id="appIcon" class="content">
-            <img src="/images/appicon.svg" alt="">
-         </div>
-     </div>
-
-     <div id="feature-container" class="ourApps-content">
-         <div id="feature-id">
-            <h2>Features:</h2>
-         </div>
-       
-     <div class="features">
-        
-        <div class="card">
-              <h4><b>Simple</b></h4>
-              <p> It's simple and easy <br> to use.</p>
-            </div>
-                  
-          <div class="card">
-              <h4><b>Export notes</b></h4>
-              <p>You can export <br>your notes.</p>
-            </div>    
-        
-          <div class="card">
-              <h4><b>Backup</b></h4>
-              <p>Backup your notes <br>in local storage.</p>
-            </div>
-          <div class="card">
-              <h4><b>Swipe edit and delete</b></h4>
-              <p>You can swipe edit <br>and delete notes.</p>
-            </div>          
-     </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="Pocket Server home">
+        <img src="images/pocket-server/pocket-server-logo.png" alt="" width="42" height="42">
+        <span>Pocket<span class="brand-accent">Server</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#playground">Playground</a><a href="#faq">FAQ</a>
+        <a class="nav-download" href="https://play.google.com/store/apps/details?id=in.thefission.pocketserverfree" target="_blank" rel="noreferrer">Get the app <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-</div>
- </section>  
+  </header>
 
- <!-- TheFission Torch App Section  -->
- <section id="our_apps">
-    <div class="container-apps" >
-    <div class="ourApps-content">
-        <div class="content">
-           <h1>Upcoming Torch app</h1>
-           <p> theFission Torch is our Android
-               torch app. <br>
-               This is more helpful for anyone who
-               wants to use torch for daily use. <br>
-               Our upcoming apps will be notified soon.
-           </p>
+  <main id="main">
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> A LOCAL API SERVER FOR ANDROID</div>
+        <h1>Your API lab.<br><span>In your pocket.</span></h1>
+        <p class="hero-lede">Build and try local endpoints right from your Android phone. Shape JSON responses, start your server, and connect from devices on the same network.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://play.google.com/store/apps/details?id=in.thefission.pocketserverfree" target="_blank" rel="noreferrer"><span class="play-mark" aria-hidden="true">▶</span> Download for Android</a>
+          <a class="button button-quiet" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
         </div>
-        <div id="appIcon" class="content">
-           <img src="/images/torch_icon.svg" alt="">
-        </div>
-    </div>
-
-    <!-- <div id="feature-container" class="ourApps-content">
-        <div id="feature-id">
-           <h2>Features:</h2>
-        </div>
-      
-    <div class="features">
-       
-       <div class="card">
-             <h4><b>Simple</b></h4>
-             <p> It's simple and easy <br> to use.</p>
-           </div>
-                 
-         <div class="card">
-             <h4><b>Export notes</b></h4>
-             <p>You can export <br>your notes.</p>
-           </div>    
-       
-         <div class="card">
-             <h4><b>Backup</b></h4>
-             <p>Backup your notes <br>in local storage.</p>
-           </div>
-         <div class="card">
-             <h4><b>Swipe edit and delete</b></h4>
-             <p>You can swipe edit <br>and delete notes.</p>
-           </div>          
-    </div>
-   </div> -->
-</div>
-</section>  
-  <!-- ===========================Contact Page ==================-->
-
-<div id="contact-page">
- <section id="contact_us">
-  <div class="contact">
-      <div class="text-content">
-            <h2>You can mail us at:</h2>
-            <p>thefission.in@gmail.com</p>
+        <div class="hero-note"><span class="mini-lock" aria-hidden="true">⌁</span> Your phone hosts the server on your local network</div>
       </div>
-      <div class="contact_form">
-            <h1>Contact Us</h1>
-            <div class="contact_form2">
-            <form action="">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="fname" ><br>
-                <label for="mail">E-mail</label>
-                <input type="text" name="mail" id="mail"><br>
-                <label for="subject">Message</label>
-                <textarea id="subject" name="subject" 
-                placeholder=""
-                 ></textarea>
-                <input type="submit" value="Send">
-            </form>
+      <div class="hero-visual reveal" aria-label="Pocket Server running on an Android phone">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="phone hero-phone">
+          <div class="phone-screen"><img src="images/pocket-server/server-running.png" alt="Pocket Server running with Wi-Fi enabled and a local server URL" fetchpriority="high"></div>
         </div>
-
+        <div class="float-chip chip-live"><span class="status-dot"></span><span><b>Server ready</b><small>On your network</small></span></div>
+        <div class="float-chip chip-url"><span class="chip-icon">⌘</span><span><small>LOCAL ENDPOINT</small><b>192.168.1.100:4040</b></span></div>
+        <div class="hero-grid" aria-hidden="true"></div>
       </div>
-  </div>
+      <div class="hero-bottom"><span>BUILT FOR QUICK API TESTING</span><span class="hero-rule"></span><span>NO CLOUD REQUIRED</span></div>
+    </section>
 
- </section>
-</div>  
+    <section class="trust-strip" aria-label="Pocket Server highlights">
+      <div class="section-wrap trust-inner"><span><i>01</i> Android-first</span><span><i>02</i> Local network</span><span><i>03</i> JSON responses</span><span><i>04</i> Made by TheFission</span></div>
+    </section>
 
+    <section class="section-wrap features-section" id="features">
+      <div class="section-heading reveal"><div><p class="eyebrow">A SMALL SERVER, A BIG HELP</p><h2>Make API testing<br><span>feel effortless.</span></h2></div><p class="section-intro">Skip the setup overhead when you need a quick endpoint for a prototype, demo, or local test. Pocket Server keeps the essentials close at hand.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-main reveal"><div class="feature-icon icon-green">{ }</div><p class="card-kicker">01 / ENDPOINTS</p><h3>Define your routes</h3><p>Create endpoints and responses in the app, then find them in a searchable list when you need them.</p><span class="feature-line"></span><div class="endpoint-mini"><span class="method">GET</span><span>/api/posts</span><span class="mini-check">✓</span></div><div class="endpoint-mini"><span class="method method-post">POST</span><span>/api/profile</span><span class="mini-check">✓</span></div></article>
+        <article class="feature-card reveal"><div class="feature-icon icon-blue">↗</div><p class="card-kicker">02 / LOCAL ACCESS</p><h3>Connect on your network</h3><p>Use Wi-Fi or a hotspot, then reach the server URL from another device on the same network.</p><div class="network-art" aria-hidden="true"><span class="network-phone">▯</span><span class="network-link"></span><span class="network-laptop">▱</span></div></article>
+        <article class="feature-card reveal"><div class="feature-icon icon-amber">Ⅱ</div><p class="card-kicker">03 / CONTROL</p><h3>Start when you need it</h3><p>Start or stop the server from the main screen and see its connection status and URL.</p><div class="server-pill"><span class="status-dot"></span> SERVER RUNNING <b>●</b></div></article>
+      </div>
+      <div class="feature-footnote"><span class="footnote-mark">i</span><p>Local API testing is the focus. Pocket Server runs on your Android device; this page does not imply a hosted or public cloud service.</p></div>
+    </section>
 
-      <!-- ===========================Footer ==================-->
- <footer id="footer"> 
-     <div class="footer-container">
-        <div id="footer1" class="footer-item"  >
-            <div class="footer-item1">
-                    <a href="#main-page">Home</a>
-                    <a href="#contact-page">Contact</a>
-                    <a href="">FAQs</a>
-                    <a href="#our_apps" id="apps-button">Apps</a>
-            </div>
-            <p>© 2024 theFission|All rights reserved.</p>
-        </div>
-        <div id="social-media-links" class="footer-item">
-            <p>Follow us on:</p> 
-            <div class="footer-item2">
-            <a href="#" class="fa fa-facebook"></a>
-            <a href="#" class="fa fa-twitter"></a>
-            <a href="#" class="fa fa-instagram"></a>
-            <a href="#" class="fa fa-linkedin"></a>
-          </div>
-          <img src="/images/whitelogo.svg" alt="" onclick="main-page">
-        </div>
-        <div id="privacypolicy" class="footer-item">
-            <div class="footer-item3">
-                <a href="t&c.html">Terms and conditions</a>
-                <a href="privacy_policy.html">Privacy Policy</a>
-                <a href="#contact-page">Feedback</a>
-        </div>
-        <img src="/images/GooglePlayIcon.svg" alt="" onclick="appLink()">
-        </div>
-     </div>
-     
- </footer>
-<script>
+    <section class="how-section" id="how-it-works"><div class="section-wrap how-wrap">
+      <div class="section-heading reveal"><div><p class="eyebrow">FROM IDEA TO RESPONSE</p><h2>Three steps.<br><span>One local server.</span></h2></div><p class="section-intro">A straightforward flow for trying an API without spinning up a separate server environment.</p></div>
+      <div class="steps-grid">
+        <article class="step-card reveal"><span class="step-number">01</span><div class="step-symbol symbol-route">⌁</div><h3>Set up an endpoint</h3><p>Choose a route and configure the response you want to test.</p><span class="step-arrow">↗</span></article>
+        <article class="step-card reveal"><span class="step-number">02</span><div class="step-symbol symbol-wifi">⌁</div><h3>Join the same network</h3><p>Connect your phone and the device making the request to the same Wi-Fi or hotspot.</p><span class="step-arrow">↗</span></article>
+        <article class="step-card reveal"><span class="step-number">03</span><div class="step-symbol symbol-play">▶</div><h3>Start and make a request</h3><p>Start the server and use the displayed local URL as your base address.</p><span class="step-arrow">✓</span></article>
+      </div>
+    </div></section>
 
- /* When the user scrolls down, hide the navbar. When the user scrolls up, show the navbar */
+    <section class="section-wrap showcase-section" id="screenshots">
+      <div class="section-heading reveal"><div><p class="eyebrow">A LOOK INSIDE</p><h2>Made to be clear<br><span>at a glance.</span></h2></div><p class="section-intro">Real screens from Pocket Server. Browse the onboarding, server controls, and endpoint list.</p></div>
+      <div class="showcase-layout reveal">
+        <div class="showcase-copy"><div class="screen-count"><span id="screen-index">01</span> <i>/</i> 03</div><h3 id="screen-title">A friendly first run</h3><p id="screen-description">Meet Pocket Server and get a quick introduction to creating endpoints and responses.</p><div class="gallery-controls"><button class="gallery-arrow" id="gallery-prev" type="button" aria-label="Previous screenshot">←</button><div class="gallery-dots" role="group" aria-label="Choose screenshot"><button class="gallery-dot is-active" type="button" aria-label="Show welcome screen" aria-pressed="true" data-screen="0"></button><button class="gallery-dot" type="button" aria-label="Show server screen" aria-pressed="false" data-screen="1"></button><button class="gallery-dot" type="button" aria-label="Show endpoints screen" aria-pressed="false" data-screen="2"></button></div><button class="gallery-arrow" id="gallery-next" type="button" aria-label="Next screenshot">→</button></div></div>
+        <div class="showcase-stage"><div class="stage-glow"></div><div class="phone showcase-phone"><div class="phone-screen"><img id="showcase-image" src="images/pocket-server/onboarding.png" alt="Pocket Server welcome screen" loading="lazy"></div></div><div class="stage-caption"><span class="status-dot"></span> POCKET SERVER FOR ANDROID</div></div>
+      </div>
+    </section>
 
-var prevScrollpos = window.pageYOffset;
-window.onscroll = function() {
-    var header = document.getElementById("header");
-  var currentScrollPos = window.pageYOffset;
-  if (prevScrollpos > currentScrollPos) {
-    header.style.top = "0";
-    header.classList.add('active');
-    
-  } else{
-    header.style.top = "-160px";
-    header.classList.remove('active');
-  }
-  if(currentScrollPos==0){
-      header.classList.remove('active');
-  }
-  prevScrollpos = currentScrollPos;
-};
+    <section class="playground-section" id="playground"><div class="section-wrap playground-wrap">
+      <div class="playground-copy reveal"><p class="eyebrow">A TINY TOOL FOR YOUR NEXT TEST</p><h2>Shape your JSON.<br><span>Keep moving.</span></h2><p>Format and validate a response body before you add it to an endpoint. This browser playground is a local utility—not a connection to your phone or a live server.</p><div class="playground-tip"><span>↳</span> Your text stays in this browser tab.</div></div>
+      <div class="editor-card reveal"><div class="editor-top"><div class="editor-window-dots"><i></i><i></i><i></i></div><span>RESPONSE.JSON</span><span class="editor-local"><span class="status-dot"></span> LOCAL</span></div><div class="editor-body"><label class="sr-only" for="json-input">JSON response editor</label><textarea id="json-input" spellcheck="false" aria-describedby="json-status">{
+  "message": "Pocket Server is ready",
+  "items": [
+    { "id": 1, "name": "Sample endpoint" },
+    { "id": 2, "name": "Another response" }
+  ]
+}</textarea><div class="editor-actions"><span class="json-status" id="json-status" role="status" aria-live="polite"><span class="status-dot"></span> Valid JSON</span><div><button class="text-button" type="button" id="json-reset">Reset</button><button class="button button-small" type="button" id="json-format">Format JSON <span aria-hidden="true">↗</span></button></div></div></div></div>
+    </div></section>
 
-/*****************App link*************/
+    <section class="section-wrap faq-section" id="faq"><div class="faq-heading reveal"><p class="eyebrow">GOOD TO KNOW</p><h2>Questions, <span>answered.</span></h2><p>Some quick context before you put Pocket Server to work.</p></div><div class="faq-list reveal">
+      <details class="faq-item"><summary>What is Pocket Server?<span class="faq-plus" aria-hidden="true"></span></summary><p>Pocket Server turns your Android device into a local API server for creating and trying endpoints and JSON responses.</p></details>
+      <details class="faq-item"><summary>How do I connect to the server?<span class="faq-plus" aria-hidden="true"></span></summary><p>Connect the device making the request to the same Wi-Fi network or hotspot as your phone. Start the server and use the local server URL shown in the app.</p></details>
+      <details class="faq-item"><summary>Does Pocket Server host my API in the cloud?<span class="faq-plus" aria-hidden="true"></span></summary><p>No. Pocket Server runs on your Android device and is intended for local network access. This portfolio’s JSON playground is also just a browser-side formatting tool.</p></details>
+      <details class="faq-item"><summary>Where can I download the app?<span class="faq-plus" aria-hidden="true"></span></summary><p>Pocket Server is available on Google Play. Use the download link on this page to open its listing.</p></details>
+    </div></section>
 
-function appLink() {
-    window.open("https://play.google.com/store/apps/details?id=in.thefission.notesappfree");
+    <section class="download-section"><div class="section-wrap download-panel reveal"><div class="download-orb" aria-hidden="true"></div><div class="download-content"><p class="eyebrow">YOUR NEXT TEST STARTS HERE</p><h2>Bring your API lab<br>with you.</h2><p>Get Pocket Server for Android and try a local endpoint from your pocket.</p><div class="hero-actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=in.thefission.pocketserverfree" target="_blank" rel="noreferrer">Download on Google Play <span aria-hidden="true">↗</span></a></div></div><img class="download-logo" src="images/pocket-server/pocket-server-logo.png" alt="Pocket Server app logo" width="160" height="160" loading="lazy"></div></section>
 
-}
+    <section class="contact-section section-wrap" id="contact"><div class="contact-card reveal"><div class="contact-mark" aria-hidden="true">✉</div><div class="contact-copy"><p class="eyebrow">LET’S TALK</p><h2>Have an enquiry<br>or business idea?</h2><p>For Pocket Server questions, project enquiries, or business-related work, send us an email.</p></div><a class="button button-contact" href="mailto:thefission.in@gmail.com?subject=Pocket%20Server%20enquiry">Email TheFission <span aria-hidden="true">↗</span></a></div></section>
+  </main>
 
-// function myFunction() {
-//   var x = document.getElementById("myTopnav");
-//   if (x.className === "topnav") {
-//     x.className += " responsive";
-//   } else {
-//     x.className = "topnav";
-//   }
-// }
-
-</script>
-
+  <footer class="site-footer"><div class="section-wrap footer-top"><a class="brand footer-brand" href="#top"><img src="images/pocket-server/pocket-server-logo.png" alt="" width="36" height="36"><span>Pocket<span class="brand-accent">Server</span></span></a><p>A local API lab, made by <a href="https://github.com/thefission" target="_blank" rel="noreferrer">TheFission</a>.</p><a class="back-top" href="#top">Back to top ↑</a></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> TheFission. Pocket Server for Android.</span><div><a href="pocketserver_privacy_policy.html">Privacy policy</a><a href="t%26c.html">Terms &amp; conditions</a><a href="mailto:thefission.in@gmail.com">Contact</a></div></div></footer>
+  <script src="scripts/pocket-server.js" defer></script>
 </body>
 </html>
